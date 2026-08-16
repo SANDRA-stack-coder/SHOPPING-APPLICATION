@@ -14,6 +14,7 @@
    6. Search shopping items
    7. Store data using local storage
    8. Display total number of items
+   9. Tested with empty input - validation
    ========================================================== */
 
 const STORAGE_KEY = "marketlist.items.v1";
