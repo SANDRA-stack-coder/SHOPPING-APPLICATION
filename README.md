@@ -9,6 +9,7 @@
 **Group:** 5 | **Project Group:** 6
 
 **Project Topic:** Shopping Application — A software application that allows users to prepare and manage a shopping list before visiting the market
+Core features implemented and tested.
 
 ---
 
